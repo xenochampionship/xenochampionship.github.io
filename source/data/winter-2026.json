@@ -62,6 +62,16 @@
         "losses": 0,
         "omw": 0
       }
+    },
+    {
+      "name": "Girbs",
+      "platform": "PC",
+      "results": {
+        "played": 0,
+        "wins": 0,
+        "losses": 0,
+        "omw": 0
+      }
     }
   ],
   "fixtures": [
@@ -90,6 +100,21 @@
       "player2": "Zackadola",
       "platform1": "PC",
       "platform2": "PC",
+      "umpire": "TBC",
+      "streamLink": null,
+      "status": "planning",
+      "winner": null
+    },
+    {
+      "fixtureId": "League",
+      "round": 1,
+      "date": "",
+      "time": "",
+      "timeZone": "UTC+01:00",
+      "player1": "Scarecr0w",
+      "player2": "Girbs",
+      "platform1": "",
+      "platform2": "",
       "umpire": "TBC",
       "streamLink": null,
       "status": "planning",
