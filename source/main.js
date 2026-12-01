@@ -1823,11 +1823,21 @@ function renderLeagueEventInfo(definition, status, content) {
 function renderLeagueInfoCards(definition, metadata) {
     const registration = metadata?.registration || {};
     const registrationUrl = getSafeExternalUrl(registration.registrationLink);
+    const dateRange = parseTournamentDateRange(metadata?.dates || definition.dates);
+    const status = getLeagueStatus(definition, { metadata });
+    const hasStarted = dateRange
+        ? new Date() >= dateRange.start
+        : ['active', 'past'].includes(status.key);
+    const registrationMessage = hasStarted
+        ? 'Registration is closed because this League has started.'
+        : registrationUrl
+            ? 'Use the link below to register for this league.'
+            : 'Registration details will be announced here when available.';
     const registrationHtml = `
         <div class="card registration-card">
             <h2 class="para-h1">League Registration</h2>
-            <p class="para-txt">${registrationUrl ? 'Use the link below to register for this league.' : 'Registration details will be announced here when available.'}</p>
-            ${registrationUrl ? `<a href="${registrationUrl}" class="btn registration-btn" target="_blank" rel="noopener">Register Now</a>` : ''}
+            <p class="para-txt">${registrationMessage}</p>
+            ${registrationUrl && !hasStarted ? `<a href="${registrationUrl}" class="btn registration-btn" target="_blank" rel="noopener">Register Now</a>` : ''}
         </div>
     `;
 
