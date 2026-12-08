@@ -57,20 +57,20 @@
       "name": "Scarecr0w",
       "platform": "PC",
       "results": {
-        "played": 0,
-        "wins": 0,
+        "played": 1,
+        "wins": 1,
         "losses": 0,
-        "omw": 0
+        "omw": 100
       }
     },
     {
       "name": "Girbs",
       "platform": "PC",
       "results": {
-        "played": 0,
+        "played": 1,
         "wins": 0,
-        "losses": 0,
-        "omw": 0
+        "losses": 1,
+        "omw": 33.33
       }
     }
   ],
@@ -108,17 +108,17 @@
     {
       "fixtureId": "League",
       "round": 1,
-      "date": "",
-      "time": "",
+      "date": "2026-12-06",
+      "time": "14:00",
       "timeZone": "UTC+01:00",
       "player1": "Scarecr0w",
       "player2": "Girbs",
-      "platform1": "",
-      "platform2": "",
-      "umpire": "TBC",
+      "platform1": "PC",
+      "platform2": "PC",
+      "umpire": "JamieHarperUK",
       "streamLink": null,
-      "status": "planning",
-      "winner": null
+      "status": "completed",
+      "winner": "Scarecr0w"
     }
   ]
 }
