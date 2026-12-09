@@ -78,16 +78,16 @@
     {
       "fixtureId": "League",
       "round": 1,
-      "date": "",
-      "time": "",
+      "date": "2026-12-13",
+      "time": "12:30",
       "timeZone": "UTC+01:00",
       "player1": "ItIsYeOwl",
       "player2": "masscolder",
       "platform1": "PC",
       "platform2": "PC",
-      "umpire": "TBC",
+      "umpire": "JamieHarperUK",
       "streamLink": null,
-      "status": "planning",
+      "status": "scheduled",
       "winner": null
     },
     {
