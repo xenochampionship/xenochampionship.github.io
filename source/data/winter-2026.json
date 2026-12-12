@@ -40,7 +40,7 @@
         "played": 0,
         "wins": 0,
         "losses": 0,
-        "omw": 0
+        "omw": 33.33
       }
     },
     {
@@ -50,7 +50,7 @@
         "played": 0,
         "wins": 0,
         "losses": 0,
-        "omw": 0
+        "omw": 100
       }
     },
     {
@@ -93,17 +93,17 @@
     {
       "fixtureId": "League",
       "round": 1,
-      "date": "",
-      "time": "",
+      "date": "2026-12-12",
+      "time": "02:00",
       "timeZone": "UTC+01:00",
       "player1": "Yellow Jacket",
       "player2": "Brood Father Torid",
       "platform1": "PC",
       "platform2": "PC",
-      "umpire": "TBC",
+      "umpire": "JamieHarperUK",
       "streamLink": null,
-      "status": "planning",
-      "winner": null
+      "status": "completed",
+      "winner": "Yellow Jacket"
     },
     {
       "fixtureId": "League",
