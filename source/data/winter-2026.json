@@ -119,6 +119,51 @@
       "streamLink": null,
       "status": "completed",
       "winner": "Scarecr0w"
+    },
+    {
+      "fixtureId": "League",
+      "round": 2,
+      "date": "",
+      "time": "",
+      "timeZone": "UTC+01:00",
+      "player1": "masscolder",
+      "player2": "Scarecr0w",
+      "platform1": "PC",
+      "platform2": "PC",
+      "umpire": "TBC",
+      "streamLink": null,
+      "status": "planning",
+      "winner": null
+    },
+    {
+      "fixtureId": "League",
+      "round": 2,
+      "date": "",
+      "time": "",
+      "timeZone": "UTC+01:00",
+      "player1": "Yellow Jacket",
+      "player2": "Girbs",
+      "platform1": "PC",
+      "platform2": "PC",
+      "umpire": "TBC",
+      "streamLink": null,
+      "status": "planning",
+      "winner": null
+    },
+    {
+      "fixtureId": "League",
+      "round": 2,
+      "date": "",
+      "time": "",
+      "timeZone": "UTC+01:00",
+      "player1": "ItIsYeOwl",
+      "player2": "Brood Father Torid",
+      "platform1": "PC",
+      "platform2": "PC",
+      "umpire": "TBC",
+      "streamLink": null,
+      "status": "planning",
+      "winner": null
     }
   ]
 }
