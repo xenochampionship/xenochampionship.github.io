@@ -17,20 +17,20 @@
       "name": "ItIsYeOwl",
       "platform": "PC",
       "results": {
-        "played": 0,
+        "played": 1,
         "wins": 0,
-        "losses": 0,
-        "omw": 0
+        "losses": 1,
+        "omw": 100
       }
     },
     {
       "name": "masscolder",
       "platform": "PC",
       "results": {
-        "played": 0,
-        "wins": 0,
+        "played": 1,
+        "wins": 1,
         "losses": 0,
-        "omw": 0
+        "omw": 33.33
       }
     },
     {
@@ -79,7 +79,7 @@
       "fixtureId": "League",
       "round": 1,
       "date": "2026-12-13",
-      "time": "12:30",
+      "time": "14:30",
       "timeZone": "UTC+01:00",
       "player1": "ItIsYeOwl",
       "player2": "masscolder",
@@ -87,8 +87,8 @@
       "platform2": "PC",
       "umpire": "JamieHarperUK",
       "streamLink": null,
-      "status": "scheduled",
-      "winner": null
+      "status": "completed",
+      "winner": "masscolder"
     },
     {
       "fixtureId": "League",
