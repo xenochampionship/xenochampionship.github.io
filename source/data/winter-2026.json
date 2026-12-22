@@ -27,18 +27,18 @@
       "name": "masscolder",
       "platform": "PC",
       "results": {
-        "played": 1,
+        "played": 2,
         "wins": 1,
-        "losses": 0,
-        "omw": 33.33
+        "losses": 1,
+        "omw": 41.67
       }
     },
     {
       "name": "Yellow Jacket",
       "platform": "PC",
       "results": {
-        "played": 1,
-        "wins": 1,
+        "played": 2,
+        "wins": 2,
         "losses": 0,
         "omw": 33.33
       }
@@ -57,19 +57,19 @@
       "name": "Scarecr0w",
       "platform": "PC",
       "results": {
-        "played": 1,
-        "wins": 1,
+        "played": 2,
+        "wins": 2,
         "losses": 0,
-        "omw": 33.33
+        "omw": 41.67
       }
     },
     {
       "name": "Girbs",
       "platform": "PC",
       "results": {
-        "played": 1,
+        "played": 2,
         "wins": 0,
-        "losses": 1,
+        "losses": 2,
         "omw": 100
       }
     }
@@ -123,44 +123,44 @@
     {
       "fixtureId": "League",
       "round": 2,
-      "date": "2026-12-19",
-      "time": "19:00",
+      "date": "2026-12-20",
+      "time": "22:04",
+      "timeZone": "UTC+01:00",
+      "player1": "masscolder",
+      "player2": "Scarecr0w",
+      "platform1": "PC",
+      "platform2": "PC",
+      "umpire": "JamieHarperUK",
+      "streamLink": null,
+      "status": "completed",
+      "winner": "Scarecr0w"
+    },
+    {
+      "fixtureId": "League",
+      "round": 2,
+      "date": "2026-12-21",
+      "time": "02:35",
+      "timeZone": "UTC+01:00",
+      "player1": "Yellow Jacket",
+      "player2": "Girbs",
+      "platform1": "PC",
+      "platform2": "PC",
+      "umpire": "JamieHarperUK",
+      "streamLink": null,
+      "status": "completed",
+      "winner": "Yellow Jacket"
+    },
+    {
+      "fixtureId": "League",
+      "round": 2,
+      "date": "",
+      "time": "",
       "timeZone": "UTC+01:00",
       "player1": "ItIsYeOwl",
       "player2": "Brood Father Torid",
       "platform1": "PC",
       "platform2": "PC",
       "umpire": "JamieHarperUK",
-      "streamLink": null,
-      "status": "scheduled",
-      "winner": null
-    },
-    {
-      "fixtureId": "League",
-      "round": 2,
-      "date": "",
-      "time": "",
-      "timeZone": "UTC+01:00",
-      "player1": "masscolder",
-      "player2": "Scarecr0w",
-      "platform1": "PC",
-      "platform2": "PC",
-      "umpire": "TBC",
-      "streamLink": null,
-      "status": "planning",
-      "winner": null
-    },
-    {
-      "fixtureId": "League",
-      "round": 2,
-      "date": "",
-      "time": "",
-      "timeZone": "UTC+01:00",
-      "player1": "Yellow Jacket",
-      "player2": "Girbs",
-      "platform1": "PC",
-      "platform2": "PC",
-      "umpire": "TBC",
       "streamLink": null,
       "status": "planning",
       "winner": null
